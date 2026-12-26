@@ -9,14 +9,14 @@
 ## The monsters
 
 <p align="center">
-  <a href="media/swarmer-pack.mp4"><img src="media/swarmer-pack.gif" alt="A pack of Swarmers circling and leaping" width="100%"></a><br>
-  <b>Swarmer.</b> All mouth. Never alone. When the throat lights up, it is about to leap. (<a href="media/swarmer.mp4">One, up close</a>)
+  <a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/swarmer-pack.mp4"><img src="media/swarmer-pack.gif" alt="A pack of Swarmers circling and leaping" width="100%"></a><br>
+  <b>Swarmer.</b> All mouth. Never alone. When the throat lights up, it is about to leap. (<a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/swarmer.mp4">One, up close</a>)
 </p>
 
 <table>
   <tr>
-    <td width="50%"><a href="media/bruiser.mp4"><img src="media/bruiser.gif" alt="The Bruiser punching with burning fists" width="100%"></a></td>
-    <td width="50%"><a href="media/roller.mp4"><img src="media/roller.gif" alt="The Roller turning edge-on and rolling" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/bruiser.mp4"><img src="media/bruiser.gif" alt="The Bruiser punching with burning fists" width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/roller.mp4"><img src="media/roller.gif" alt="The Roller turning edge-on and rolling" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><b>Bruiser.</b> A boxer with fists bigger than his head. The burning one is coming for you.</td>
@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-<p align="center"><sub>Blender renders. Click a clip for the full video.</sub></p>
+<p align="center"><sub>Blender renders. Click a clip to download the full video.</sub></p>
 
 ## The city
 
@@ -43,8 +43,8 @@ One street, about 600,000 triangles: a theatre, a diner built to walk into, a pa
 ## The fight
 
 <p align="center">
-  <a href="media/gameplay.mp4"><img src="media/gameplay.gif" alt="First-person gameplay on the city street: lava, explosions, kicks and riding a monster" width="100%"></a><br>
-  <sub>Real gameplay in Unreal, recorded 26 December. The monsters here are still stand-ins for the models above. <a href="media/gameplay.mp4">Watch 30 seconds with sound</a> (flashing lights).</sub>
+  <a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/gameplay.mp4"><img src="media/gameplay.gif" alt="First-person gameplay on the city street: lava, explosions, kicks and riding a monster" width="100%"></a><br>
+  <sub>Real gameplay in Unreal, recorded 26 December. The monsters here are still stand-ins for the models above. <a href="https://github.com/mohammed-fatta/fury-rage/raw/main/media/gameplay.mp4">Download the 30-second cut with sound</a> (flashing lights).</sub>
 </p>
 
 ## Built so far
